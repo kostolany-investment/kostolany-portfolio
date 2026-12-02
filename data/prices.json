@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-02T20:51:29.029Z",
+  "updatedAt": "2026-12-02T22:34:26.845Z",
   "prices": {
     "A": {
       "price": 372500,
@@ -7,43 +7,43 @@
       "marketStatus": "CLOSE",
       "tradedAt": "2026-12-02T20:00:00+09:00",
       "changeRate": -1.32,
-      "fetchedAt": "2026-12-02T20:51:27.738Z",
+      "fetchedAt": "2026-12-02T22:34:25.809Z",
       "stale": false
     },
     "B": {
-      "price": 140.03,
+      "price": 139.87,
       "source": "naver",
-      "marketStatus": "OPEN",
-      "tradedAt": "2026-12-02T15:51:28-05:00",
-      "changeRate": 1.84,
-      "fetchedAt": "2026-12-02T20:51:27.784Z",
+      "marketStatus": "CLOSE",
+      "tradedAt": "2026-12-02T16:00:00-05:00",
+      "changeRate": 1.72,
+      "fetchedAt": "2026-12-02T22:34:25.853Z",
       "stale": false
     },
     "C": {
-      "price": 52.93,
+      "price": 53.06,
       "source": "naver",
-      "marketStatus": "OPEN",
-      "tradedAt": "2026-12-02T15:51:28-05:00",
-      "changeRate": -1.27,
-      "fetchedAt": "2026-12-02T20:51:27.785Z",
+      "marketStatus": "CLOSE",
+      "tradedAt": "2026-12-02T16:00:00-05:00",
+      "changeRate": -1.03,
+      "fetchedAt": "2026-12-02T22:34:25.854Z",
       "stale": false
     },
     "D": {
-      "price": 1.08,
+      "price": 1.06,
       "source": "naver",
-      "marketStatus": "OPEN",
-      "tradedAt": "2026-12-02T15:51:28-05:00",
-      "changeRate": 5.88,
-      "fetchedAt": "2026-12-02T20:51:27.786Z",
+      "marketStatus": "CLOSE",
+      "tradedAt": "2026-12-02T16:00:00-05:00",
+      "changeRate": 3.92,
+      "fetchedAt": "2026-12-02T22:34:25.855Z",
       "stale": false
     },
     "E": {
-      "price": 145,
+      "price": 144,
       "source": "upbit",
       "marketStatus": null,
-      "tradedAt": "2026-12-02T20:47:33.155Z",
-      "changeRate": 2.8368794299999998,
-      "fetchedAt": "2026-12-02T20:51:27.787Z",
+      "tradedAt": "2026-12-02T22:34:07.405Z",
+      "changeRate": 2.12765957,
+      "fetchedAt": "2026-12-02T22:34:25.856Z",
       "stale": false
     }
   }
