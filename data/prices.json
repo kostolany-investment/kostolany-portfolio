@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-03T13:05:41.277Z",
+  "updatedAt": "2026-12-03T15:35:20.436Z",
   "prices": {
     "A": {
       "price": 385000,
@@ -7,43 +7,43 @@
       "marketStatus": "CLOSE",
       "tradedAt": "2026-12-03T20:00:00+09:00",
       "changeRate": 3.36,
-      "fetchedAt": "2026-12-03T13:05:40.355Z",
+      "fetchedAt": "2026-12-03T15:35:19.490Z",
       "stale": false
     },
     "B": {
-      "price": 139.87,
+      "price": 139.84,
       "source": "naver",
-      "marketStatus": "CLOSE",
-      "tradedAt": "2026-12-02T16:00:00-05:00",
-      "changeRate": 1.72,
-      "fetchedAt": "2026-12-03T13:05:40.400Z",
+      "marketStatus": "OPEN",
+      "tradedAt": "2026-12-03T10:35:17-05:00",
+      "changeRate": -0.02,
+      "fetchedAt": "2026-12-03T15:35:19.536Z",
       "stale": false
     },
     "C": {
-      "price": 53.06,
+      "price": 49.79,
       "source": "naver",
-      "marketStatus": "CLOSE",
-      "tradedAt": "2026-12-02T16:00:00-05:00",
-      "changeRate": -1.03,
-      "fetchedAt": "2026-12-03T13:05:40.400Z",
+      "marketStatus": "OPEN",
+      "tradedAt": "2026-12-03T10:35:20-05:00",
+      "changeRate": -6.17,
+      "fetchedAt": "2026-12-03T15:35:19.537Z",
       "stale": false
     },
     "D": {
-      "price": 1.06,
+      "price": 1.13,
       "source": "naver",
-      "marketStatus": "CLOSE",
-      "tradedAt": "2026-12-02T16:00:00-05:00",
-      "changeRate": 3.92,
-      "fetchedAt": "2026-12-03T13:05:40.401Z",
+      "marketStatus": "OPEN",
+      "tradedAt": "2026-12-03T10:35:20-05:00",
+      "changeRate": 6.13,
+      "fetchedAt": "2026-12-03T15:35:19.538Z",
       "stale": false
     },
     "E": {
-      "price": 132,
+      "price": 140,
       "source": "upbit",
       "marketStatus": null,
-      "tradedAt": "2026-12-03T13:05:18.695Z",
-      "changeRate": -6.3829787200000005,
-      "fetchedAt": "2026-12-03T13:05:40.402Z",
+      "tradedAt": "2026-12-03T15:35:08.660Z",
+      "changeRate": -0.70921986,
+      "fetchedAt": "2026-12-03T15:35:19.539Z",
       "stale": false
     }
   }
