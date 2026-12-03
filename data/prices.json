@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-03T19:30:40.999Z",
+  "updatedAt": "2026-12-03T21:32:13.044Z",
   "prices": {
     "A": {
       "price": 385000,
@@ -7,43 +7,43 @@
       "marketStatus": "CLOSE",
       "tradedAt": "2026-12-03T20:00:00+09:00",
       "changeRate": 3.36,
-      "fetchedAt": "2026-12-03T19:30:40.017Z",
+      "fetchedAt": "2026-12-03T21:32:12.285Z",
       "stale": false
     },
     "B": {
-      "price": 139.25,
+      "price": 138.74,
       "source": "naver",
-      "marketStatus": "OPEN",
-      "tradedAt": "2026-12-03T14:30:40-05:00",
-      "changeRate": -0.44,
-      "fetchedAt": "2026-12-03T19:30:40.078Z",
+      "marketStatus": "CLOSE",
+      "tradedAt": "2026-12-03T16:00:00-05:00",
+      "changeRate": -0.81,
+      "fetchedAt": "2026-12-03T21:32:12.327Z",
       "stale": false
     },
     "C": {
-      "price": 50.7,
+      "price": 50.52,
       "source": "naver",
-      "marketStatus": "OPEN",
-      "tradedAt": "2026-12-03T14:30:40-05:00",
-      "changeRate": -4.45,
-      "fetchedAt": "2026-12-03T19:30:40.079Z",
+      "marketStatus": "CLOSE",
+      "tradedAt": "2026-12-03T16:00:00-05:00",
+      "changeRate": -4.79,
+      "fetchedAt": "2026-12-03T21:32:12.328Z",
       "stale": false
     },
     "D": {
-      "price": 1.13,
+      "price": 1.15,
       "source": "naver",
-      "marketStatus": "OPEN",
-      "tradedAt": "2026-12-03T14:30:40-05:00",
-      "changeRate": 6.6,
-      "fetchedAt": "2026-12-03T19:30:40.080Z",
+      "marketStatus": "CLOSE",
+      "tradedAt": "2026-12-03T16:00:00-05:00",
+      "changeRate": 8.49,
+      "fetchedAt": "2026-12-03T21:32:12.328Z",
       "stale": false
     },
     "E": {
-      "price": 134,
+      "price": 141,
       "source": "upbit",
       "marketStatus": null,
-      "tradedAt": "2026-12-03T19:30:09.530Z",
-      "changeRate": -4.96453901,
-      "fetchedAt": "2026-12-03T19:30:40.082Z",
+      "tradedAt": "2026-12-03T21:32:07.065Z",
+      "changeRate": 0,
+      "fetchedAt": "2026-12-03T21:32:12.330Z",
       "stale": false
     }
   }
