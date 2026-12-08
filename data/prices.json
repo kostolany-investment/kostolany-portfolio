@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-08T14:22:53.026Z",
+  "updatedAt": "2026-12-08T15:38:55.111Z",
   "prices": {
     "A": {
       "price": 377000,
@@ -7,43 +7,43 @@
       "marketStatus": "CLOSE",
       "tradedAt": "2026-12-08T20:00:00+09:00",
       "changeRate": 1.07,
-      "fetchedAt": "2026-12-08T14:22:51.877Z",
+      "fetchedAt": "2026-12-08T15:38:53.822Z",
       "stale": false
     },
     "B": {
-      "price": 128.2,
+      "price": 131.25,
       "source": "naver",
-      "marketStatus": "CLOSE",
-      "tradedAt": "2026-12-07T16:00:00-05:00",
-      "changeRate": -2.89,
-      "fetchedAt": "2026-12-08T14:22:51.934Z",
+      "marketStatus": "OPEN",
+      "tradedAt": "2026-12-08T10:38:53-05:00",
+      "changeRate": 2.38,
+      "fetchedAt": "2026-12-08T15:38:53.866Z",
       "stale": false
     },
     "C": {
-      "price": 50.45,
+      "price": 50.64,
       "source": "naver",
-      "marketStatus": "CLOSE",
-      "tradedAt": "2026-12-07T16:00:00-05:00",
-      "changeRate": 0.86,
-      "fetchedAt": "2026-12-08T14:22:51.935Z",
+      "marketStatus": "OPEN",
+      "tradedAt": "2026-12-08T10:38:55-05:00",
+      "changeRate": 0.38,
+      "fetchedAt": "2026-12-08T15:38:53.867Z",
       "stale": false
     },
     "D": {
-      "price": 1.06,
+      "price": 1.05,
       "source": "naver",
-      "marketStatus": "CLOSE",
-      "tradedAt": "2026-12-07T16:00:00-05:00",
-      "changeRate": -0.93,
-      "fetchedAt": "2026-12-08T14:22:51.936Z",
+      "marketStatus": "OPEN",
+      "tradedAt": "2026-12-08T10:38:55-05:00",
+      "changeRate": -1.42,
+      "fetchedAt": "2026-12-08T15:38:53.868Z",
       "stale": false
     },
     "E": {
-      "price": 127,
+      "price": 123,
       "source": "upbit",
       "marketStatus": null,
-      "tradedAt": "2026-12-08T14:22:40.677Z",
-      "changeRate": 5.833333329999999,
-      "fetchedAt": "2026-12-08T14:22:51.938Z",
+      "tradedAt": "2026-12-08T15:38:51.711Z",
+      "changeRate": 2.5,
+      "fetchedAt": "2026-12-08T15:38:53.869Z",
       "stale": false
     }
   }
