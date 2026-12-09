@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-09T20:39:02.618Z",
+  "updatedAt": "2026-12-09T21:52:06.138Z",
   "prices": {
     "A": {
       "price": 373000,
@@ -7,43 +7,43 @@
       "marketStatus": "CLOSE",
       "tradedAt": "2026-12-09T20:00:00+09:00",
       "changeRate": -0.8,
-      "fetchedAt": "2026-12-09T20:39:01.204Z",
+      "fetchedAt": "2026-12-09T21:52:05.156Z",
       "stale": false
     },
     "B": {
-      "price": 137.01,
+      "price": 137.98,
       "source": "naver",
-      "marketStatus": "OPEN",
-      "tradedAt": "2026-12-09T15:39:02-05:00",
-      "changeRate": 1.39,
-      "fetchedAt": "2026-12-09T20:39:01.250Z",
+      "marketStatus": "CLOSE",
+      "tradedAt": "2026-12-09T16:00:00-05:00",
+      "changeRate": 2.11,
+      "fetchedAt": "2026-12-09T21:52:05.201Z",
       "stale": false
     },
     "C": {
-      "price": 53.53,
+      "price": 54.15,
       "source": "naver",
-      "marketStatus": "OPEN",
-      "tradedAt": "2026-12-09T15:39:02-05:00",
-      "changeRate": 2.33,
-      "fetchedAt": "2026-12-09T20:39:01.251Z",
+      "marketStatus": "CLOSE",
+      "tradedAt": "2026-12-09T16:00:00-05:00",
+      "changeRate": 3.52,
+      "fetchedAt": "2026-12-09T21:52:05.202Z",
       "stale": false
     },
     "D": {
       "price": 1.06,
       "source": "naver",
-      "marketStatus": "OPEN",
-      "tradedAt": "2026-12-09T15:39:02-05:00",
-      "changeRate": 1.44,
-      "fetchedAt": "2026-12-09T20:39:01.252Z",
+      "marketStatus": "CLOSE",
+      "tradedAt": "2026-12-09T16:00:00-05:00",
+      "changeRate": 1.92,
+      "fetchedAt": "2026-12-09T21:52:05.203Z",
       "stale": false
     },
     "E": {
-      "price": 131,
+      "price": 134,
       "source": "upbit",
       "marketStatus": null,
-      "tradedAt": "2026-12-09T20:38:52.874Z",
-      "changeRate": -11.48648649,
-      "fetchedAt": "2026-12-09T20:39:01.253Z",
+      "tradedAt": "2026-12-09T21:51:59.786Z",
+      "changeRate": -9.45945946,
+      "fetchedAt": "2026-12-09T21:52:05.204Z",
       "stale": false
     }
   }
