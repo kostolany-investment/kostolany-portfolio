@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-09T12:54:11.058Z",
+  "updatedAt": "2026-12-09T14:58:20.206Z",
   "prices": {
     "A": {
       "price": 373000,
@@ -7,43 +7,43 @@
       "marketStatus": "CLOSE",
       "tradedAt": "2026-12-09T20:00:00+09:00",
       "changeRate": -0.8,
-      "fetchedAt": "2026-12-09T12:54:09.907Z",
+      "fetchedAt": "2026-12-09T14:58:19.001Z",
       "stale": false
     },
     "B": {
-      "price": 135.13,
+      "price": 133.85,
       "source": "naver",
-      "marketStatus": "CLOSE",
-      "tradedAt": "2026-12-08T16:00:00-05:00",
-      "changeRate": 5.4,
-      "fetchedAt": "2026-12-09T12:54:09.951Z",
+      "marketStatus": "OPEN",
+      "tradedAt": "2026-12-09T09:58:19-05:00",
+      "changeRate": -0.95,
+      "fetchedAt": "2026-12-09T14:58:19.045Z",
       "stale": false
     },
     "C": {
-      "price": 52.31,
+      "price": 52.9,
       "source": "naver",
-      "marketStatus": "CLOSE",
-      "tradedAt": "2026-12-08T16:00:00-05:00",
-      "changeRate": 3.69,
-      "fetchedAt": "2026-12-09T12:54:09.952Z",
+      "marketStatus": "OPEN",
+      "tradedAt": "2026-12-09T09:58:20-05:00",
+      "changeRate": 1.13,
+      "fetchedAt": "2026-12-09T14:58:19.046Z",
       "stale": false
     },
     "D": {
-      "price": 1.04,
+      "price": 1.05,
       "source": "naver",
-      "marketStatus": "CLOSE",
-      "tradedAt": "2026-12-08T16:00:00-05:00",
-      "changeRate": -1.89,
-      "fetchedAt": "2026-12-09T12:54:09.953Z",
+      "marketStatus": "OPEN",
+      "tradedAt": "2026-12-09T09:58:20-05:00",
+      "changeRate": 0.48,
+      "fetchedAt": "2026-12-09T14:58:19.047Z",
       "stale": false
     },
     "E": {
-      "price": 140,
+      "price": 142,
       "source": "upbit",
       "marketStatus": null,
-      "tradedAt": "2026-12-09T12:54:08.483Z",
-      "changeRate": -5.40540541,
-      "fetchedAt": "2026-12-09T12:54:09.954Z",
+      "tradedAt": "2026-12-09T14:58:15.605Z",
+      "changeRate": -4.0540540499999995,
+      "fetchedAt": "2026-12-09T14:58:19.048Z",
       "stale": false
     }
   }
