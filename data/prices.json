@@ -1,49 +1,49 @@
 {
-  "updatedAt": "2026-12-10T12:58:38.221Z",
+  "updatedAt": "2026-12-11T06:32:31.561Z",
   "prices": {
     "A": {
-      "price": 378500,
+      "price": 364500,
       "source": "naver",
-      "marketStatus": "CLOSE",
-      "tradedAt": "2026-12-10T20:00:00+09:00",
-      "changeRate": 1.07,
-      "fetchedAt": "2026-12-10T12:58:36.740Z",
+      "marketStatus": "OPEN",
+      "tradedAt": "2026-12-11T15:30:00+09:00",
+      "changeRate": -3.32,
+      "fetchedAt": "2026-12-11T06:32:30.595Z",
       "stale": false
     },
     "B": {
-      "price": 137.98,
+      "price": 139.22,
       "source": "naver",
       "marketStatus": "CLOSE",
-      "tradedAt": "2026-12-09T16:00:00-05:00",
-      "changeRate": 2.11,
-      "fetchedAt": "2026-12-10T12:58:36.799Z",
+      "tradedAt": "2026-12-10T16:00:00-05:00",
+      "changeRate": 0.9,
+      "fetchedAt": "2026-12-11T06:32:30.639Z",
       "stale": false
     },
     "C": {
-      "price": 54.15,
+      "price": 52.49,
       "source": "naver",
       "marketStatus": "CLOSE",
-      "tradedAt": "2026-12-09T16:00:00-05:00",
-      "changeRate": 3.52,
-      "fetchedAt": "2026-12-10T12:58:36.800Z",
+      "tradedAt": "2026-12-10T16:00:00-05:00",
+      "changeRate": -3.07,
+      "fetchedAt": "2026-12-11T06:32:30.640Z",
       "stale": false
     },
     "D": {
-      "price": 1.06,
+      "price": 0.97,
       "source": "naver",
       "marketStatus": "CLOSE",
-      "tradedAt": "2026-12-09T16:00:00-05:00",
-      "changeRate": 1.92,
-      "fetchedAt": "2026-12-10T12:58:36.801Z",
+      "tradedAt": "2026-12-10T16:00:00-05:00",
+      "changeRate": -8.49,
+      "fetchedAt": "2026-12-11T06:32:30.641Z",
       "stale": false
     },
     "E": {
-      "price": 134,
+      "price": 127,
       "source": "upbit",
       "marketStatus": null,
-      "tradedAt": "2026-12-10T12:58:32.096Z",
-      "changeRate": -1.47058824,
-      "fetchedAt": "2026-12-10T12:58:36.802Z",
+      "tradedAt": "2026-12-11T06:32:20.872Z",
+      "changeRate": 0,
+      "fetchedAt": "2026-12-11T06:32:30.642Z",
       "stale": false
     }
   }
