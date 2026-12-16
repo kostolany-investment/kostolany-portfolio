@@ -1,49 +1,49 @@
 {
-  "updatedAt": "2026-12-15T06:49:50.966Z",
+  "updatedAt": "2026-12-16T02:41:32.181Z",
   "prices": {
     "A": {
-      "price": 368000,
+      "price": 359000,
       "source": "naver",
       "marketStatus": "OPEN",
-      "tradedAt": "2026-12-15T15:30:00+09:00",
-      "changeRate": -4.66,
-      "fetchedAt": "2026-12-15T06:49:49.747Z",
+      "tradedAt": "2026-12-16T11:41:32.088445+09:00",
+      "changeRate": -2.45,
+      "fetchedAt": "2026-12-16T02:41:31.263Z",
       "stale": false
     },
     "B": {
-      "price": 146.95,
+      "price": 149.25,
       "source": "naver",
       "marketStatus": "CLOSE",
-      "tradedAt": "2026-12-14T16:00:00-05:00",
-      "changeRate": 1.51,
-      "fetchedAt": "2026-12-15T06:49:49.783Z",
+      "tradedAt": "2026-12-15T16:00:00-05:00",
+      "changeRate": 1.57,
+      "fetchedAt": "2026-12-16T02:41:31.304Z",
       "stale": false
     },
     "C": {
-      "price": 49.65,
+      "price": 47.71,
       "source": "naver",
       "marketStatus": "CLOSE",
-      "tradedAt": "2026-12-14T16:00:00-05:00",
-      "changeRate": -5.77,
-      "fetchedAt": "2026-12-15T06:49:49.784Z",
+      "tradedAt": "2026-12-15T16:00:00-05:00",
+      "changeRate": -3.91,
+      "fetchedAt": "2026-12-16T02:41:31.305Z",
       "stale": false
     },
     "D": {
-      "price": 1.17,
+      "price": 1.12,
       "source": "naver",
       "marketStatus": "CLOSE",
-      "tradedAt": "2026-12-14T16:00:00-05:00",
-      "changeRate": 17.93,
-      "fetchedAt": "2026-12-15T06:49:49.785Z",
+      "tradedAt": "2026-12-15T16:00:00-05:00",
+      "changeRate": -4.27,
+      "fetchedAt": "2026-12-16T02:41:31.306Z",
       "stale": false
     },
     "E": {
-      "price": 135,
+      "price": 133,
       "source": "upbit",
       "marketStatus": null,
-      "tradedAt": "2026-12-15T06:49:34.673Z",
-      "changeRate": 0.74626866,
-      "fetchedAt": "2026-12-15T06:49:49.786Z",
+      "tradedAt": "2026-12-16T02:41:28.948Z",
+      "changeRate": 0.75757576,
+      "fetchedAt": "2026-12-16T02:41:31.307Z",
       "stale": false
     }
   }
