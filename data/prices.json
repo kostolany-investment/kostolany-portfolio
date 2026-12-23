@@ -1,49 +1,49 @@
 {
-  "updatedAt": "2026-12-23T07:23:41.145Z",
+  "updatedAt": "2026-12-23T15:09:02.325Z",
   "prices": {
     "A": {
-      "price": 409000,
+      "price": 412000,
       "source": "naver",
-      "marketStatus": "OPEN",
-      "tradedAt": "2026-12-23T16:23:40.936731+09:00",
-      "changeRate": 1.49,
-      "fetchedAt": "2026-12-23T07:23:40.154Z",
+      "marketStatus": "CLOSE",
+      "tradedAt": "2026-12-23T20:00:00+09:00",
+      "changeRate": 2.23,
+      "fetchedAt": "2026-12-23T15:09:01.457Z",
       "stale": false
     },
     "B": {
-      "price": 150.35,
+      "price": 158.96,
       "source": "naver",
-      "marketStatus": "CLOSE",
-      "tradedAt": "2026-12-22T16:00:00-05:00",
-      "changeRate": -0.94,
-      "fetchedAt": "2026-12-23T07:23:40.198Z",
+      "marketStatus": "OPEN",
+      "tradedAt": "2026-12-23T10:09:02-05:00",
+      "changeRate": 5.73,
+      "fetchedAt": "2026-12-23T15:09:01.511Z",
       "stale": false
     },
     "C": {
-      "price": 51.5,
+      "price": 50.86,
       "source": "naver",
-      "marketStatus": "CLOSE",
-      "tradedAt": "2026-12-22T16:00:00-05:00",
-      "changeRate": -4.86,
-      "fetchedAt": "2026-12-23T07:23:40.199Z",
+      "marketStatus": "OPEN",
+      "tradedAt": "2026-12-23T10:09:02-05:00",
+      "changeRate": -1.25,
+      "fetchedAt": "2026-12-23T15:09:01.512Z",
       "stale": false
     },
     "D": {
-      "price": 1.12,
+      "price": 1.06,
       "source": "naver",
-      "marketStatus": "CLOSE",
-      "tradedAt": "2026-12-22T16:00:00-05:00",
-      "changeRate": -1.75,
-      "fetchedAt": "2026-12-23T07:23:40.199Z",
+      "marketStatus": "OPEN",
+      "tradedAt": "2026-12-23T10:09:02-05:00",
+      "changeRate": -5.8,
+      "fetchedAt": "2026-12-23T15:09:01.513Z",
       "stale": false
     },
     "E": {
       "price": 163,
       "source": "upbit",
       "marketStatus": null,
-      "tradedAt": "2026-12-23T07:23:25.325Z",
+      "tradedAt": "2026-12-23T15:05:59.329Z",
       "changeRate": -0.6097560999999999,
-      "fetchedAt": "2026-12-23T07:23:40.201Z",
+      "fetchedAt": "2026-12-23T15:09:01.515Z",
       "stale": false
     }
   }
