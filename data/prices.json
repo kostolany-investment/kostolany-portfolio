@@ -1,49 +1,49 @@
 {
-  "updatedAt": "2026-12-23T20:46:42.780Z",
+  "updatedAt": "2026-12-24T00:56:52.249Z",
   "prices": {
     "A": {
-      "price": 412000,
+      "price": 417000,
       "source": "naver",
-      "marketStatus": "CLOSE",
-      "tradedAt": "2026-12-23T20:00:00+09:00",
-      "changeRate": 2.23,
-      "fetchedAt": "2026-12-23T20:46:41.779Z",
+      "marketStatus": "OPEN",
+      "tradedAt": "2026-12-24T09:56:51.99842+09:00",
+      "changeRate": 1.21,
+      "fetchedAt": "2026-12-24T00:56:51.058Z",
       "stale": false
     },
     "B": {
-      "price": 155.75,
+      "price": 154.91,
       "source": "naver",
-      "marketStatus": "OPEN",
-      "tradedAt": "2026-12-23T15:46:42-05:00",
-      "changeRate": 3.59,
-      "fetchedAt": "2026-12-23T20:46:41.820Z",
+      "marketStatus": "CLOSE",
+      "tradedAt": "2026-12-23T16:00:00-05:00",
+      "changeRate": 3.03,
+      "fetchedAt": "2026-12-24T00:56:51.102Z",
       "stale": false
     },
     "C": {
-      "price": 51.22,
+      "price": 51.38,
       "source": "naver",
-      "marketStatus": "OPEN",
-      "tradedAt": "2026-12-23T15:46:42-05:00",
-      "changeRate": -0.53,
-      "fetchedAt": "2026-12-23T20:46:41.821Z",
+      "marketStatus": "CLOSE",
+      "tradedAt": "2026-12-23T16:00:00-05:00",
+      "changeRate": -0.23,
+      "fetchedAt": "2026-12-24T00:56:51.103Z",
       "stale": false
     },
     "D": {
-      "price": 1.1,
+      "price": 1.09,
       "source": "naver",
-      "marketStatus": "OPEN",
-      "tradedAt": "2026-12-23T15:46:42-05:00",
-      "changeRate": -2.23,
-      "fetchedAt": "2026-12-23T20:46:41.822Z",
+      "marketStatus": "CLOSE",
+      "tradedAt": "2026-12-23T16:00:00-05:00",
+      "changeRate": -2.68,
+      "fetchedAt": "2026-12-24T00:56:51.104Z",
       "stale": false
     },
     "E": {
-      "price": 172,
+      "price": 170,
       "source": "upbit",
       "marketStatus": null,
-      "tradedAt": "2026-12-23T20:46:28.399Z",
-      "changeRate": 4.87804878,
-      "fetchedAt": "2026-12-23T20:46:41.823Z",
+      "tradedAt": "2026-12-24T00:56:29.424Z",
+      "changeRate": 0,
+      "fetchedAt": "2026-12-24T00:56:51.105Z",
       "stale": false
     }
   }
