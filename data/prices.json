@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31T18:09:47.320Z",
+  "updatedAt": "2026-12-31T23:44:25.310Z",
   "prices": {
     "A": {
       "price": 490000,
@@ -7,43 +7,43 @@
       "marketStatus": "CLOSE",
       "tradedAt": "2026-12-30T20:00:00+09:00",
       "changeRate": 7.93,
-      "fetchedAt": "2026-12-31T18:09:46.246Z",
+      "fetchedAt": "2026-12-31T23:44:23.884Z",
       "stale": false
     },
     "B": {
-      "price": 150.43,
+      "price": 152.34,
       "source": "naver",
-      "marketStatus": "OPEN",
-      "tradedAt": "2026-12-31T13:09:47-05:00",
-      "changeRate": -0.38,
-      "fetchedAt": "2026-12-31T18:09:46.288Z",
+      "marketStatus": "CLOSE",
+      "tradedAt": "2026-12-31T16:00:00-05:00",
+      "changeRate": 0.89,
+      "fetchedAt": "2026-12-31T23:44:23.940Z",
       "stale": false
     },
     "C": {
-      "price": 52.08,
+      "price": 52.75,
       "source": "naver",
-      "marketStatus": "OPEN",
-      "tradedAt": "2026-12-31T13:09:47-05:00",
-      "changeRate": -2.11,
-      "fetchedAt": "2026-12-31T18:09:46.289Z",
+      "marketStatus": "CLOSE",
+      "tradedAt": "2026-12-31T16:00:00-05:00",
+      "changeRate": -0.85,
+      "fetchedAt": "2026-12-31T23:44:23.941Z",
       "stale": false
     },
     "D": {
       "price": 0.99,
       "source": "naver",
-      "marketStatus": "OPEN",
-      "tradedAt": "2026-12-31T13:09:47-05:00",
-      "changeRate": -1.99,
-      "fetchedAt": "2026-12-31T18:09:46.289Z",
+      "marketStatus": "CLOSE",
+      "tradedAt": "2026-12-31T16:00:00-05:00",
+      "changeRate": -2.21,
+      "fetchedAt": "2026-12-31T23:44:23.942Z",
       "stale": false
     },
     "E": {
-      "price": 164,
+      "price": 166,
       "source": "upbit",
       "marketStatus": null,
-      "tradedAt": "2026-12-31T18:08:11.842Z",
-      "changeRate": -5.74712644,
-      "fetchedAt": "2026-12-31T18:09:46.291Z",
+      "tradedAt": "2026-12-31T23:43:19.514Z",
+      "changeRate": -4.59770115,
+      "fetchedAt": "2026-12-31T23:44:23.944Z",
       "stale": false
     }
   }
