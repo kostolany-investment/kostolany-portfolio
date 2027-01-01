@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-01T04:06:31.727Z",
+  "updatedAt": "2027-01-01T12:42:16.780Z",
   "prices": {
     "A": {
       "price": 490000,
@@ -7,7 +7,7 @@
       "marketStatus": "CLOSE",
       "tradedAt": "2026-12-30T20:00:00+09:00",
       "changeRate": 7.93,
-      "fetchedAt": "2027-01-01T04:06:30.347Z",
+      "fetchedAt": "2027-01-01T12:42:15.470Z",
       "stale": false
     },
     "B": {
@@ -16,7 +16,7 @@
       "marketStatus": "CLOSE",
       "tradedAt": "2026-12-31T16:00:00-05:00",
       "changeRate": 0.89,
-      "fetchedAt": "2027-01-01T04:06:30.405Z",
+      "fetchedAt": "2027-01-01T12:42:15.515Z",
       "stale": false
     },
     "C": {
@@ -25,7 +25,7 @@
       "marketStatus": "CLOSE",
       "tradedAt": "2026-12-31T16:00:00-05:00",
       "changeRate": -0.85,
-      "fetchedAt": "2027-01-01T04:06:30.406Z",
+      "fetchedAt": "2027-01-01T12:42:15.516Z",
       "stale": false
     },
     "D": {
@@ -34,16 +34,16 @@
       "marketStatus": "CLOSE",
       "tradedAt": "2026-12-31T16:00:00-05:00",
       "changeRate": -2.21,
-      "fetchedAt": "2027-01-01T04:06:30.407Z",
+      "fetchedAt": "2027-01-01T12:42:15.516Z",
       "stale": false
     },
     "E": {
-      "price": 165,
+      "price": 174,
       "source": "upbit",
       "marketStatus": null,
-      "tradedAt": "2027-01-01T04:06:03.026Z",
-      "changeRate": -0.60240964,
-      "fetchedAt": "2027-01-01T04:06:30.409Z",
+      "tradedAt": "2027-01-01T12:42:11.426Z",
+      "changeRate": 4.81927711,
+      "fetchedAt": "2027-01-01T12:42:15.518Z",
       "stale": false
     }
   }
